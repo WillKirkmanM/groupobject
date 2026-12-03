@@ -1,0 +1,8 @@
+[package]
+name = "groupobject"
+version = "0.1.0"
+edition = "2024"
+description = "The GroupObject Command Groups Text Records by Selected Fields, Reporting Group Sizes and Optionally Listing Each Group’s Members"
+
+[dependencies]
+clap = { version = "=4.6.6", default-features = false, features = ["derive", "std", "help", "usage", "error-context"] }
